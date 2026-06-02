@@ -1,0 +1,24 @@
+#openai
+langchain==0.2.16
+streamlit
+langchain-community
+#langchain-openai
+Ollama
+#huggingface_hub
+#transformers
+#torch
+python-dotenv
+PyPDF2
+#faiss-cpu==1.7.4; sys_platform == "linux"
+#tiktoken
+langchain_ollama
+#unstructured
+pinecone
+pypdf
+pandas 
+langchain_pinecone
+pinecone-client
+#cassio
+#datasets
+langchain-text-splitters
+
